@@ -29,5 +29,5 @@ I have experience contributing to open source projects and supporting technologi
 - Running
 
 ## GitHub Stats
-![GitHub Stats](https://github-readme-stats-three-rho-46.vercel.app/api?username=JotacBravo&show_icons=true&theme=radical&cache_seconds=1800)
+![GitHub Stats](https://github-readme-stats-three-rho-46.vercel.app/api?username=JotacBravo&show_icons=true&theme=radical&cache_seconds=1800&include_all_commits=true)
 
